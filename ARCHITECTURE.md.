@@ -1,0 +1,77 @@
+🏗️ KokaVPN — Architecture
+
+1. Overview
+
+KokaVPN is a cross-platform VPN service developed by KokaAi.
+
+2. Client Applications
+
+Android
+
+- Flutter UI
+- Native Kotlin VPN integration
+- WireGuard tunnel
+
+iOS
+
+- Flutter UI
+- Native Swift VPN integration
+- Network Extension
+
+Windows
+
+- Flutter UI
+- Native Windows VPN integration
+- WireGuard tunnel
+
+3. Backend
+
+Technology: Go
+
+Responsibilities:
+
+- User authentication
+- Device management
+- Server selection
+- Subscription management
+- VPN configuration delivery
+
+4. Database
+
+Technology: PostgreSQL
+
+Stores:
+
+- User accounts
+- Subscription status
+- Registered devices
+- Server metadata
+
+5. VPN Infrastructure
+
+Protocol: WireGuard
+
+Responsibilities:
+
+- Secure encrypted tunnels
+- Server health monitoring
+- Connection management
+- Traffic limits
+
+6. Security Principles
+
+- Secure authentication
+- Encryption in transit
+- Minimal data collection
+- No logging of browsing contents
+- Protected configuration secrets
+
+7. Development Roadmap
+
+1. Project foundation
+2. Application interface
+3. VPN integration
+4. Backend development
+5. Subscription system
+6. Security testing
+7. Release
